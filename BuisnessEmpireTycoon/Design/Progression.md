@@ -1,116 +1,65 @@
-# PROGRESSION DU JOUEUR
+# Progression
 
-## 1. Objectif
+## Objectif
+La progression doit donner au joueur une sensation claire d'évolution : partir de rien, devenir stable financièrement, gagner en liberté, puis construire et développer ses entreprises.
 
-La progression doit représenter l'évolution du joueur, de ses compétences, de sa situation financière et de ses activités.
+Elle doit rester variée. Le joueur ne doit pas être obligé de répéter une seule activité pour avancer.
 
-Elle doit être progressive, motivante et durable. Elle doit aussi renouveler régulièrement les possibilités de jeu pour éviter que le joueur répète toujours les mêmes actions.
+## Grandes phases
+1. **Départ :** découvrir la ville, trouver un premier emploi et commencer à gagner de l'argent.
+2. **Stabilisation :** améliorer son quotidien, économiser et accéder à davantage de possibilités.
+3. **Indépendance :** développer ses compétences, acquérir un véhicule et accéder à de meilleurs logements ou emplois.
+4. **Entrepreneuriat :** créer ou acheter une première activité et apprendre à la gérer.
+5. **Expansion :** recruter, développer plusieurs activités et investir dans l'immobilier.
+6. **Empire :** gérer un ensemble d'entreprises et de propriétés, développer sa réputation et poursuivre ses propres ambitions.
 
-## 2. Axes de progression
+Ces phases sont des repères de conception, pas un parcours rigide imposé à chaque joueur.
 
-### Niveau général
-- Expérience (XP).
-- Niveaux.
-- Déblocages.
-- Objectifs et récompenses.
+## Compétences
+Les compétences envisagées comprennent :
+- commerce ;
+- management ;
+- négociation ;
+- mécanique ;
+- immobilier ;
+- gestion financière.
 
-### Compétences
-- Commerce.
-- Management.
-- Négociation.
-- Mécanique.
-- Immobilier.
-- Gestion financière.
+Elles doivent progresser grâce à des activités pertinentes. Une compétence ne doit pas simplement augmenter en répétant une action sans intérêt.
 
-### Réputation
-La réputation représente la reconnaissance du joueur dans différents domaines.
+## Niveau et expérience
+Un niveau général et de l'expérience peuvent servir à structurer certains déblocages. La formule d'expérience, les seuils et les récompenses restent à définir après les premiers tests.
 
-### Fortune
-La fortune représente la situation économique globale du joueur.
+Les niveaux ne doivent pas remplacer la progression économique ni empêcher inutilement le joueur d'essayer différentes activités.
 
-## 3. Grandes phases
+## Réputation
+La réputation peut évoluer selon les actions et résultats du joueur : qualité du travail, fiabilité, gestion de ses entreprises et interactions. Ses effets doivent être visibles et compréhensibles.
 
-### Phase 1 — Départ
-Le joueur découvre son logement, explore la ville et cherche son premier emploi.
+## Objectifs et variété
+Le joueur doit pouvoir poursuivre plusieurs types d'objectifs :
+- objectifs immédiats liés à son activité actuelle ;
+- projets personnels à moyen terme ;
+- ambitions économiques à long terme ;
+- découvertes, événements et défis ponctuels.
 
-### Phase 2 — Stabilisation
-Il gagne ses premiers revenus, économise et améliore progressivement son quotidien.
+Les missions et activités doivent être suffisamment variées pour éviter une routine constante. Les métiers doivent avoir des mécaniques différentes ; les entreprises doivent présenter des décisions de gestion ; la ville doit proposer des découvertes et opportunités.
 
-### Phase 3 — Indépendance
-Il commence à développer ses propres activités et à prendre des décisions économiques.
+Les objectifs peuvent guider le joueur, mais ne doivent pas lui dicter en permanence une seule façon de jouer.
 
-### Phase 4 — Entrepreneuriat
-Il possède son premier commerce, recrute et apprend à gérer une entreprise.
+## Déblocages
+Les nouvelles possibilités peuvent inclure des emplois, quartiers, propriétés, véhicules, services du téléphone et types d'entreprises. Chaque déblocage doit apporter une nouvelle expérience ou une décision intéressante, pas uniquement un chiffre supérieur.
 
-### Phase 5 — Expansion
-Il développe plusieurs établissements et investit dans l'immobilier et d'autres secteurs.
+## Équilibre et respect du joueur
+- Ne pas rendre la progression artificiellement lente.
+- Ne pas rendre les achats importants trop faciles ou sans intérêt.
+- Ne pas obliger à se connecter chaque jour pour ne pas perdre de progression.
+- Les récompenses hors ligne, si elles sont ajoutées, doivent être plafonnées et clairement expliquées.
+- Éviter les systèmes qui punissent fortement une absence du joueur.
+- La progression doit rester agréable aussi bien sur de courtes sessions que sur de longues sessions.
 
-### Phase 6 — Empire
-Il dirige plusieurs entreprises et possède un patrimoine important.
-
-Ces phases sont des repères de conception, pas des niveaux obligatoires.
-
-## 4. Déblocages
-
-Les niveaux et compétences pourront débloquer :
-- De nouveaux emplois.
-- Des promotions.
-- De nouveaux quartiers.
-- Des types de commerces.
-- Des possibilités immobilières.
-- Des options de gestion avancées.
-- De nouvelles activités et opportunités.
-
-Les conditions précises seront définies lors de l'équilibrage.
-
-## 5. Variété et renouvellement
-
-Le joueur ne doit pas être enfermé dans une seule routine.
-
-La progression doit régulièrement ouvrir de nouvelles façons de jouer :
-- Des métiers qui ne reposent pas tous sur les mêmes actions.
-- Des missions et objectifs de types différents.
-- Des défis liés aux entreprises et à la gestion.
-- Des événements et opportunités temporaires dans la ville.
-- Des découvertes et interactions avec les NPC et les autres joueurs.
-- Des projets personnels à court, moyen et long terme.
-
-Les nouvelles activités doivent apporter de vraies décisions ou mécaniques, pas simplement répéter une tâche avec une récompense plus élevée.
-
-Les systèmes doivent proposer de la variété sans imposer une connexion quotidienne ni pénaliser excessivement les absences.
-
-## 6. Objectifs
-
-Le joueur doit pouvoir poursuivre plusieurs objectifs :
-- Un objectif immédiat, facile à comprendre.
-- Un projet personnel qui demande plusieurs étapes.
-- Une ambition à long terme, comme développer une entreprise ou acquérir une propriété importante.
-
-Les objectifs doivent guider le joueur sans lui retirer sa liberté.
-
-## 7. Principes de progression
-
-- Pas de connexion quotidienne obligatoire.
-- Pas de pénalité excessive pour une absence.
-- Pas de répétition artificielle excessive.
-- Des objectifs variés.
-- Des récompenses cohérentes.
-- Des possibilités de progression pour différents styles de jeu.
-- Une difficulté qui évolue sans bloquer le joueur.
-
-## 8. Revenus hors ligne
-
-Les revenus hors ligne sont envisagés pour certaines entreprises.
-
-Ils devront être limités et équilibrés afin de ne pas rendre le gameplay actif inutile.
-
-## 9. Éléments à définir
-
-- Courbe d'expérience.
-- Nombre de niveaux.
-- Paliers de déblocage.
-- Gains d'expérience.
-- Progression des compétences.
-- Réputation.
-- Récompenses.
-- Limites des revenus hors ligne.
+## À définir après les prototypes
+- formule d'XP et niveaux ;
+- gains par compétence ;
+- effets de la réputation ;
+- conditions de déblocage ;
+- objectifs et récompenses ;
+- éventuels revenus hors ligne et leurs limites.
