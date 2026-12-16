@@ -1,111 +1,67 @@
-# ÉCONOMIE
+# Économie
 
-## 1. Principes fondamentaux
+## Principes fondamentaux
+- Le serveur est l'unique autorité pour l'argent et les transactions.
+- Le client peut demander une action, mais ne décide jamais du montant ni du résultat.
+- Toute transaction est vérifiée côté serveur : données chargées, montant valide, solde suffisant, propriété de l'objet et règles applicables.
+- Une transaction ne doit pas pouvoir être exécutée plusieurs fois à cause d'un spam ou d'une répétition de requête.
+- Les erreurs ne doivent pas entraîner une perte injustifiée de progression.
+- Les montants, récompenses et coûts doivent être équilibrés à partir de tests de jeu, pas choisis au hasard.
 
-L'économie doit être cohérente, compréhensible et sécurisée.
+## Situation de départ
+Le joueur commence avec **0 €**, sans véhicule, entreprise ni employé. Une petite maison délabrée lui est attribuée comme logement de départ.
 
-- Le serveur est l'unique autorité financière.
-- Le client ne peut jamais décider du montant d'une transaction.
-- Toute transaction est vérifiée côté serveur.
-- Les données financières doivent être sauvegardées.
-- Une mauvaise décision ne doit pas pouvoir détruire définitivement la progression.
+Cette maison sert de point de départ et n'est pas automatiquement considérée comme un actif revendable dans le calcul de la fortune.
 
-## 2. Situation initiale
+## Catégories financières
+Le système doit distinguer clairement :
+- argent disponible sur le joueur ;
+- solde bancaire ;
+- revenus ;
+- dépenses ;
+- dettes et remboursements ;
+- valeur des propriétés et autres actifs ;
+- revenus et coûts des entreprises.
 
-Le joueur commence avec :
-- Argent disponible : 0 €.
-- Maison de départ : maison délabrée attribuée gratuitement.
-- Aucun véhicule.
-- Aucune entreprise.
-- Aucun employé.
+L'argent disponible et l'argent en banque sont deux soldes distincts uniquement si le gameplay prévoit réellement un portefeuille et un compte bancaire séparés. Les interfaces et calculs ne doivent jamais compter deux fois la même somme.
 
-La maison de départ constitue un logement initial et ne nécessite aucun achat. Elle ne doit pas être considérée automatiquement comme un actif revendable dans le calcul de la fortune.
+## Calcul de la fortune
+La fortune nette peut être calculée selon le principe :
 
-Le premier emploi doit être accessible sans investissement préalable afin que le joueur ne soit jamais bloqué à 0 €.
+**Fortune nette = argent détenu + solde bancaire + valeur estimée des actifs possédés − dettes restantes.**
 
-## 3. Éléments financiers
+La maison de départ attribuée gratuitement est exclue de la valeur des actifs tant qu'une règle de propriété et de revente n'a pas été explicitement définie.
 
-Le système distingue :
-- Argent disponible.
-- Solde bancaire.
-- Revenus.
-- Dépenses.
-- Bénéfice net.
-- Dettes.
-- Valeur des actifs.
-- Fortune totale.
+La valeur d'un actif doit être déterminée par une règle cohérente et documentée. Ne pas confondre prix d'achat, valeur actuelle et bénéfice réellement réalisé.
 
-Les différentes catégories doivent être séparées pour permettre un historique financier précis.
+## Sources de revenus possibles
+- salaires des emplois ;
+- bénéfices des entreprises ;
+- loyers perçus ;
+- revente d'actifs, en tenant compte des coûts et éventuelles pertes ;
+- récompenses de missions ou d'événements prévus par le jeu.
 
-## 4. Fortune
+## Dépenses possibles
+- achats courants ;
+- loyer et factures ;
+- achat et entretien de véhicules ;
+- achat, amélioration et entretien de propriétés ;
+- salaires et coûts d'exploitation des entreprises ;
+- remboursements de dettes.
 
-Formule de référence :
+## Banque et historique
+Le téléphone doit permettre de consulter le solde bancaire et l'historique des opérations. Chaque opération doit avoir un motif, un montant, une date et un résultat compréhensible.
 
-Fortune = argent disponible + solde bancaire + valeur des actifs − dettes.
+Les transferts entre joueurs, s'ils sont ajoutés, devront être protégés contre les montants invalides, les répétitions de requêtes et les abus.
 
-Les actifs comprennent les biens et entreprises appartenant réellement au joueur. Les valeurs doivent être calculées côté serveur, sans possibilité de manipulation par le client.
+## Équilibrage
+Les montants de départ, salaires, prix, coûts, loyers, marges et récompenses restent à définir et à tester. Ils ne doivent pas être fixés définitivement avant d'avoir des données de jeu.
 
-Les règles de valorisation des actifs devront être définies avant leur implémentation. Il faut éviter de compter deux fois une même valeur, par exemple l'argent déjà inclus dans la trésorerie d'une entreprise.
+L'économie doit permettre une progression satisfaisante sans rendre les achats importants immédiats ni imposer des périodes d'attente artificielles.
 
-## 5. Sources de revenus
-
-Sources envisagées :
-- Salaires des emplois.
-- Revenus des entreprises.
-- Loyers perçus.
-- Revente de biens.
-- Autres activités économiques futures.
-
-## 6. Dépenses
-
-Dépenses envisagées :
-- Achats.
-- Loyers.
-- Salaires des employés.
-- Entretien des propriétés.
-- Factures.
-- Remboursements de prêts.
-- Achats professionnels.
-
-## 7. Transactions
-
-Chaque transaction doit vérifier :
-- L'identité du joueur.
-- Le chargement de ses données.
-- La validité du montant.
-- Le solde disponible.
-- Les autorisations nécessaires.
-- Les délais entre les appels.
-- L'absence de duplication de transaction.
-
-Les montants doivent être des valeurs numériques valides et respecter les règles définies par le serveur.
-
-## 8. Banque
-
-La banque permet au joueur :
-- De consulter ses soldes.
-- De consulter son historique.
-- D'effectuer des transferts autorisés.
-- De gérer ses futurs prêts.
-
-Les transferts doivent être protégés contre les abus et les doubles exécutions.
-
-## 9. Équilibrage
-
-Les valeurs suivantes restent à définir :
-- Salaires.
-- Prix des logements.
-- Prix des commerces.
-- Coûts des employés.
-- Revenus des entreprises.
-- Frais d'entretien.
-- Taux d'intérêt.
-- Valeur des actifs.
-
-Aucun équilibrage définitif ne sera adopté sans tests de gameplay. Les premières valeurs devront être testées avec plusieurs styles de progression.
-
-## 10. Sauvegarde
-
-Les données financières doivent être intégrées au système de sauvegarde général.
-
-Les transactions importantes doivent être traitées de manière à éviter les pertes et duplications en cas d'erreur ou de déconnexion.
+## Règles techniques
+- Toutes les modifications d'argent sont effectuées côté serveur.
+- Les transactions importantes sont atomiques autant que possible : débiter et créditer doivent former une opération cohérente.
+- Les données sauvegardées doivent être validées avant utilisation.
+- Les erreurs de sauvegarde et de transaction doivent être journalisées et gérées proprement.
+- Les règles de sécurité et de validation sont centralisées plutôt que dupliquées dans chaque interface.
