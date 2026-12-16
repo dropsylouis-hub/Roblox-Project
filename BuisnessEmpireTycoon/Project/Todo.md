@@ -1,28 +1,63 @@
 # À faire
 
-## Fait
-- [x] Étape 0 : structure, documentation, publication.
-- [x] Étape 1 : DataService testé dans Roblox Studio (chargement, sauvegarde, conservation après relance), selon le journal du 2026-12-13.
+## État connu
+- [x] Structure documentaire initiale créée.
+- [x] DataService testé dans Roblox Studio selon le journal du 2026-12-13 : chargement, modification de la valeur de test et conservation après relance.
+- [ ] Vérifier que les scripts présents dans Roblox Studio sont synchronisés avec les sources suivies dans GitHub. Le dépôt ne contient actuellement pas les scripts Lua du jeu.
 
-## Maintenant — préparation de l'étape 2
-- [ ] Synchroniser dans GitHub les scripts réellement présents dans Roblox Studio, en commençant par Main et DataService.
-- [ ] Vérifier que les scripts synchronisés correspondent bien à la version testée dans Studio.
-- [ ] Relire les interfaces et conventions existantes avant d'écrire EconomyService.
-- [ ] Définir et implémenter les transactions validées : gagner, dépenser et transférer.
-- [ ] Calculer la fortune côté serveur à partir de l'argent et des actifs, en tenant compte des dettes si elles sont implémentées.
-- [ ] Tester les cas valides et les refus : solde insuffisant, montant négatif, montant non numérique, montant non entier, joueur non chargé et appels trop fréquents.
+## Priorité immédiate — fiabiliser la base
+- [ ] Comparer la structure réelle de Roblox Studio avec Project/ARCHITECTURE.md.
+- [ ] Identifier précisément les scripts existants, leurs emplacements et leurs responsabilités.
+- [ ] Définir une méthode de synchronisation des scripts entre Studio et GitHub.
+- [ ] Vérifier à nouveau le chargement et la sauvegarde du DataService dans l'environnement actuel.
+- [ ] Documenter les résultats réels dans Project/Progress.md.
 
-## Ensuite
-- [ ] Étape 3 : quartier de départ (maison délabrée, rue, 2-3 bâtiments visitables).
-- [ ] Étape 4 : premier emploi et salaire.
-- [ ] Étape 5 : smartphone (banque, emplois).
-- [ ] Étape 6 : propriétés.
-- [ ] Étape 7 : premier commerce (café).
-- [ ] Étape 8 : NPC, véhicule, classement.
+## Étape suivante — économie
+- [ ] Définir clairement portefeuille et compte bancaire.
+- [ ] Créer ou finaliser EconomyService après audit des scripts existants.
+- [ ] Centraliser les opérations de crédit et de débit côté serveur.
+- [ ] Ajouter validation des montants, soldes et contextes.
+- [ ] Empêcher les doubles transactions et le spam de remotes.
+- [ ] Tester les transactions valides et invalides.
 
-## Points de nettoyage à vérifier
-- [ ] L'ancienne note « README.md est un dossier vide » est obsolète : le dépôt contient maintenant un fichier README.md, qui a été complété.
-- [ ] L'ancienne note « References/Images et References/Inspirations sont des fichiers » n'est pas confirmée par l'arborescence GitHub actuelle : ces chemins n'apparaissent pas dans le dépôt. Ne rien supprimer ou déplacer sans vérifier dans Roblox Studio.
+## Monde de départ
+- [ ] Construire une zone de départ compacte et soignée.
+- [ ] Créer la maison délabrée attribuée au joueur.
+- [ ] Prévoir les lieux essentiels et les chemins vers les premiers emplois.
+- [ ] Tester navigation, lisibilité et performances.
 
-## Règle de validation
-Ne cocher une étape comme terminée qu'après un test réel dans Roblox Studio. Après chaque étape validée, mettre à jour Progress.md, Todo.md et decisions.md.
+## Emplois
+- [ ] Définir les mécaniques des premiers métiers.
+- [ ] Implémenter les emplois avec des expériences réellement différentes.
+- [ ] Connecter les rémunérations à EconomyService.
+- [ ] Tester les abus possibles et la cohérence des récompenses.
+
+## Smartphone
+- [ ] Créer une interface adaptative PC/mobile.
+- [ ] Ajouter banque et historique.
+- [ ] Ajouter emplois et informations de carrière.
+- [ ] Ajouter carte et GPS.
+- [ ] Préparer les futures applications immobilier et entreprises.
+
+## Immobilier et entreprises
+- [ ] Définir les règles de propriété, de location et de revente.
+- [ ] Implémenter les transactions immobilières côté serveur.
+- [ ] Construire une première entreprise jouable.
+- [ ] Ajouter employés, coûts, clients et bénéfices progressivement.
+
+## Variété et qualité du gameplay
+- [ ] Concevoir des activités qui ne reposent pas toutes sur la même boucle.
+- [ ] Prévoir des missions, événements et opportunités renouvelés.
+- [ ] Donner des choix ayant des conséquences compréhensibles.
+- [ ] Tester si les activités restent intéressantes après plusieurs sessions.
+- [ ] Éviter les récompenses artificiellement frustrantes et l'obligation de connexion quotidienne.
+
+## Plus tard
+- [ ] Véhicules et déplacements.
+- [ ] NPC avec routines et interactions.
+- [ ] Activités sociales et événements de ville.
+- [ ] Classements et fonctionnalités multijoueur sécurisées.
+- [ ] Systèmes avancés de progression et de réputation.
+
+## Règle de suivi
+Ne cocher une tâche qu'après l'avoir réalisée et testée. Mettre à jour Progress.md avec la date, les changements réellement effectués, les tests et les problèmes connus.
